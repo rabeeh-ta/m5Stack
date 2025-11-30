@@ -3,10 +3,10 @@ from utils import connect_wifi, get_crypto_listings
 
 # WiFi credentials
 WIFI_SSID = "BL"
-WIFI_PASSWORD = "blend@ed345"
+WIFI_PASSWORD = "blablabla"
 
 # CoinMarketCap API key
-API_KEY = "617a6440-eec5-4326-8ff6-fd3f09faeea8"
+API_KEY = "blablablabla"
 
 # Global variables
 crypto_data = []
