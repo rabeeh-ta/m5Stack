@@ -3,10 +3,10 @@ from utils import connect_wifi, get_crypto_listings
 
 # WiFi credentials
 WIFI_SSID = "BL"
-WIFI_PASSWORD = "blablabla"
+WIFI_PASSWORD = ""
 
 # CoinMarketCap API key
-API_KEY = "blablablabla"
+API_KEY = ""
 
 # Global variables
 crypto_data = []
@@ -121,3 +121,14 @@ def run():
     while True:
         loop()
 
+# Auto-run on boot
+if __name__ == "__main__":
+    try:
+        run()
+    except (Exception, KeyboardInterrupt) as e:
+        try:
+            from utility import print_error_msg
+            print_error_msg(e)
+        except ImportError:
+            print("Error:", e)
+            print("Please update to latest firmware")
